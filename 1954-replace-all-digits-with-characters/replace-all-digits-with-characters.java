@@ -9,7 +9,7 @@ class Solution {
                 int temp2 = s.charAt(i)-'0';
                 char toAdd = (char) (temp1 + temp2);
                 ans += toAdd;
-                System.out.println(toAdd);
+                // System.out.println(toAdd);
             }
         }
 
